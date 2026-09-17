@@ -1,8 +1,8 @@
 PATH
   remote: .
   specs:
-    ask-web-fetch-mcp (0.7.2)
-      ask-mcp (>= 0.4.6)
+    ask-web-fetch-mcp (0.7.3)
+      ask-mcp (>= 0.5.0)
       ask-web-fetch (>= 0.8.0)
 
 GEM
@@ -10,7 +10,7 @@ GEM
   specs:
     addressable (2.9.0)
       public_suffix (>= 2.0.2, < 8.0)
-    ask-mcp (0.4.6)
+    ask-mcp (0.5.0)
       base64
       httpx (~> 1.4)
       json-schema (~> 5.0)
@@ -31,8 +31,8 @@ GEM
       concurrent-ruby (~> 1.1)
       websocket-driver (~> 0.7)
     hashdiff (1.2.1)
-    http-2 (1.2.2)
-    httpx (1.8.3)
+    http-2 (1.2.3)
+    httpx (1.8.4)
       http-2 (>= 1.2.0)
     json-schema (5.1.0)
       addressable (~> 2.8)
@@ -86,9 +86,9 @@ DEPENDENCIES
 
 CHECKSUMS
   addressable (2.9.0) sha256=7fdf6ac3660f7f4e867a0838be3f6cf722ace541dd97767fa42bc6cfa980c7af
-  ask-mcp (0.4.6) sha256=0b101a6bc052006e478fdc4c29a71474865481f25eba524c6894986ab8254a6a
+  ask-mcp (0.5.0) sha256=f7b34987aaa513e7e8015f29abaf4e9e932ca8f7cda12e88a60f4a9914e780d7
   ask-web-fetch (0.8.0) sha256=5badb4229f49ee68b44b1852343dc3837edc0bb2f6d85bf24db2bc5670ec42da
-  ask-web-fetch-mcp (0.7.2)
+  ask-web-fetch-mcp (0.7.3)
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   bigdecimal (4.1.2) sha256=53d217666027eab4280346fba98e7d5b66baaae1b9c3c1c0ffe89d48188a3fbd
   bundler (4.0.12) sha256=7f8b757d28dfb636e7b24fba2344ac6dd13b5b24f4b46d62573d483f211825ac
@@ -96,8 +96,8 @@ CHECKSUMS
   crack (1.0.1) sha256=ff4a10390cd31d66440b7524eb1841874db86201d5b70032028553130b6d4c7e
   ferrum (0.18.0) sha256=4cb8be16e352fc1d75f087e9214b34ec1b93ba932410c730a4724909ca89d7c6
   hashdiff (1.2.1) sha256=9c079dbc513dfc8833ab59c0c2d8f230fa28499cc5efb4b8dd276cf931457cd1
-  http-2 (1.2.2) sha256=81b5d45f50fd4cd5f8c5d09651184bec9401e3ef169c3eb3e5b003d5614a92b9
-  httpx (1.8.3) sha256=cb88f2285c4ef17164d803a640dc393d28722cba7f282ad0e7f9f926cd02dc47
+  http-2 (1.2.3) sha256=f4e3a7000e9a8ab97595f09eac44c6ec10a2aa438360758124df0ca5bcb280d4
+  httpx (1.8.4) sha256=1782ecde81eb4e961ad8735ec74a6fec8e60efeaa4592c6b2f55d72e19aaeca8
   json-schema (5.1.0) sha256=c12729e346dce58ecc9be07301f4f247aeba1e3daae208e867278f3d27c64eb7
   minitest (5.27.0) sha256=2d3b17f8a36fe7801c1adcffdbc38233b938eb0b4966e97a6739055a45fa77d5
   nokogiri (1.19.4-aarch64-linux-gnu) sha256=1269fb644a6de405057a53dd5c762b1209b43ca7424f839454d3dbc677c31a8f
