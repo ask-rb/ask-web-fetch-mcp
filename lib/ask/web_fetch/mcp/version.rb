@@ -3,7 +3,7 @@
 module Ask
   module WebFetch
     module MCP
-      VERSION = '0.7.5'
+      VERSION = '0.7.6'
     end
   end
 end
