@@ -47,8 +47,12 @@ module Ask
 
           max_chars = args['max_chars']
           Ask::WebFetch.fetch(url, max_chars: max_chars || Ask::WebFetch::DEFAULT_MAX_CHARS)
+        rescue ArgumentError
+          raise
         rescue Ask::WebFetch::Error => e
           format_error(e)
+        rescue StandardError => e
+          "Error: #{e.class.name.split('::').last}: #{e.message}"
         end
 
         private
